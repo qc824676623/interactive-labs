@@ -59,6 +59,28 @@
 
 ---
 
+## 源码
+
+流浪地球两部互动页的源码已放入 [wandering-earth/](wandering-earth/)：
+
+| 页面 | 入口 | 说明 |
+|------|------|------|
+| 流浪地球 II | [wandering-earth/beyond.html](wandering-earth/beyond.html) | `js/beyond/main.js` 为场景入口 |
+| 流浪地球 I | [wandering-earth/index.html](wandering-earth/index.html) | `js/app.js` 为场景入口 |
+
+本地预览需通过 HTTP 服务打开（importmap + ES Module 不支持 file://）：
+
+```bash
+python3 -m http.server 8000
+# 浏览器访问 http://localhost:8000/wandering-earth/
+```
+
+依赖：Three.js 位于 `wandering-earth/vendor/three/`（MIT 许可证，许可证文件已保留）；字体通过 Google Fonts 在线加载；贴图与 Hubble / ISS 模型在 `wandering-earth/assets/`，其中 NASA 3D Resources 模型为公有领域，Poly Haven 材质为 CC0。
+
+### 关于 Three.js 小游戏的源码
+
+三个小游戏（鹈鹕骑单车、运输船、飞车 3D）来自第三方项目 [riba2534/claude-opus-5-5-demo](https://github.com/riba2534/claude-opus-5-5-demo)。该项目**未声明任何开源许可证**，默认保留所有权利，因此本仓库不转载其源码，仅保留线上体验链接，并在上方站点介绍中注明来源。如需转载或二次开发，请先联系原作者取得授权。
+
 ## 说明
 
 本仓库仅作为站点导航与简介，所有内容分别托管在各自的部署地址上；页面状态以实际部署为准。
